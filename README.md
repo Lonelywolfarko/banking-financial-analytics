@@ -1,4 +1,3 @@
-
 # Banking & Financial Transaction Analytics Platform
 
 An end-to-end Banking & Financial Transaction Analytics project focused on Data Engineering, financial transaction analysis, and fraud detection using Python, Pandas, PostgreSQL, and SQL.
